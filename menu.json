@@ -84,26 +84,6 @@
     "imgUrl": "https://order.genkisushi.com.hk/media/catalog/product/c/h/chuu_toro.png?width=451&height=327&store=tc&image-type=small_image"
   },
   {
-    "name": "本鮪大拖羅壽司",
-    "imgUrl": "https://order.genkisushi.com.hk/media/catalog/product/2/3/2307_5166_genki_sep_core_menu_revamp_otoro_product_shot.png?width=451&height=327&store=tc&image-type=small_image"
-  },
-  {
-    "name": "極上吞拿魚三貫",
-    "imgUrl": "https://order.genkisushi.com.hk/media/catalog/product/2/1/2109_03833_jap_gekhd_genki_otoro_new_product_v4.png?width=451&height=327&store=tc&image-type=small_image"
-  },
-  {
-    "name": "黑松露吉列蠔壽司",
-    "imgUrl": "https://order.genkisushi.com.hk/media/catalog/product/d/e/deep-fried_oyster_with_truffle_sauce.png?width=451&height=327&store=tc&image-type=small_image"
-  },
-  {
-    "name": "北寄貝壽司",
-    "imgUrl": "https://order.genkisushi.com.hk/media/catalog/product/s/u/surf_clam.png?width=451&height=327&store=tc&image-type=small_image"
-  },
-  {
-    "name": "赤貝壽司",
-    "imgUrl": "https://order.genkisushi.com.hk/media/catalog/product/a/r/ark_shell.png?width=451&height=327&store=tc&image-type=small_image"
-  },
-  {
     "name": "熟蝦壽司",
     "imgUrl": "https://order.genkisushi.com.hk/media/catalog/product/b/o/boiled_shrimp.png?width=451&height=327&store=tc&image-type=small_image"
   },
@@ -140,10 +120,6 @@
     "imgUrl": "https://order.genkisushi.com.hk/media/catalog/product/s/w/sweet_corn_and_crab_stick_salad_in_sweet_beancurd.png?width=451&height=327&store=tc&image-type=small_image"
   },
   {
-    "name": "油甘魚壽司",
-    "imgUrl": "https://order.genkisushi.com.hk/media/catalog/product/y/e/yellowtail.png?width=451&height=327&store=tc&image-type=small_image"
-  },
-  {
     "name": "小肌壽司",
     "imgUrl": "https://order.genkisushi.com.hk/media/catalog/product/2/0/2025_core_menu_ordering_site_plp_kohada.png?width=451&height=327&store=tc&image-type=small_image"
   },
@@ -172,10 +148,6 @@
     "imgUrl": "https://order.genkisushi.com.hk/media/catalog/product/2/0/2026_core_menu_ordering_site_plp_r1_marinated_chuu_toro_with_yuzu_pepper.png?width=451&height=327&store=tc&image-type=small_image"
   },
   {
-    "name": "平貝壽司",
-    "imgUrl": "https://order.genkisushi.com.hk/media/catalog/product/2/0/2026_core_menu_ordering_site_plp_pen_shell.png?width=451&height=327&store=tc&image-type=small_image"
-  },
-  {
     "name": "炸軟殼蟹壽司",
     "imgUrl": "https://order.genkisushi.com.hk/media/catalog/product/2/0/2025_core_menu_ordering_site_plp_deep-fried_soft_shell_crab_1.png?width=451&height=327&store=tc&image-type=small_image"
   },
@@ -184,12 +156,12 @@
     "imgUrl": "https://order.genkisushi.com.hk/media/catalog/product/2/6/2609_7527_genki_digital_materials_-_prime_anago_ordering_site_tc.png?width=451&height=327&store=tc&image-type=small_image"
   },
   {
-    "name": "螺片壽司",
-    "imgUrl": "https://order.genkisushi.com.hk/media/catalog/product/w/h/whelk.png?width=451&height=327&store=tc&image-type=small_image"
-  },
-  {
     "name": "赤海蝦壽司",
     "imgUrl": "https://order.genkisushi.com.hk/media/catalog/product/r/e/red_shrimp.png?width=451&height=327&store=tc&image-type=small_image"
+  },
+  {
+    "name": "螺片壽司",
+    "imgUrl": "https://order.genkisushi.com.hk/media/catalog/product/w/h/whelk.png?width=451&height=327&store=tc&image-type=small_image"
   },
   {
     "name": "日本真鯛壽司",
@@ -458,6 +430,10 @@
   {
     "name": "炸蝦卷",
     "imgUrl": "https://order.genkisushi.com.hk/media/catalog/product/d/e/deep-fried_shrimp_roll.png?width=451&height=327&store=tc&image-type=small_image"
+  },
+  {
+    "name": "平貝壽司",
+    "imgUrl": "https://order.genkisushi.com.hk/media/catalog/product/2/0/2026_core_menu_ordering_site_plp_pen_shell.png?width=451&height=327&store=tc&image-type=small_image"
   },
   {
     "name": "牛油果卷",
