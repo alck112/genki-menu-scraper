@@ -24,6 +24,10 @@
     "imgUrl": "https://order.genkisushi.com.hk/media/catalog/product/2/0/2026_core_menu_ordering_site_plp_scallop_copy_2_1.png?width=451&height=327&store=tc&image-type=small_image"
   },
   {
+    "name": "熟帶子壽司",
+    "imgUrl": "https://order.genkisushi.com.hk/media/catalog/product/2/5/2509_sep_core_menu_update_online-ordering-site_plp_steamed_scallop.png?width=451&height=327&store=tc&image-type=small_image"
+  },
+  {
     "name": "他他醬吉列蝦壽司",
     "imgUrl": "https://order.genkisushi.com.hk/media/catalog/product/2/0/2026_core_menu_ordering_site_plp_deep-fried_shrimp_with_tartar_sauce.png?width=451&height=327&store=tc&image-type=small_image"
   },
@@ -50,6 +54,10 @@
   {
     "name": "人氣三貫壽司",
     "imgUrl": "https://order.genkisushi.com.hk/media/catalog/product/2/5/2509_sep_core_menu_update_online-ordering-site_plp_fresh_seafood_trio.png?width=451&height=327&store=tc&image-type=small_image"
+  },
+  {
+    "name": "海鮮三點壽司",
+    "imgUrl": "https://order.genkisushi.com.hk/media/catalog/product/2/5/2509_sep_core_menu_update_online-ordering-site_plp_assorted_seafood_trio.png?width=451&height=327&store=tc&image-type=small_image"
   },
   {
     "name": "三文魚壽司",
@@ -174,6 +182,10 @@
   {
     "name": "平貝壽司",
     "imgUrl": "https://order.genkisushi.com.hk/media/catalog/product/2/0/2026_core_menu_ordering_site_plp_pen_shell.png?width=451&height=327&store=tc&image-type=small_image"
+  },
+  {
+    "name": "蒜香牛油燒魷魚壽司",
+    "imgUrl": "https://order.genkisushi.com.hk/media/catalog/product/2/0/2026_core_menu_ordering_site_plp_seared_squid_with_garlic_butter.png?width=451&height=327&store=tc&image-type=small_image"
   },
   {
     "name": "炸軟殼蟹壽司",
