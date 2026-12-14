@@ -24,12 +24,24 @@
     "imgUrl": "https://order.genkisushi.com.hk/media/catalog/product/2/0/2026_core_menu_ordering_site_plp_scallop_copy_2_1.png?width=451&height=327&store=tc&image-type=small_image"
   },
   {
+    "name": "黑松露炙烤厚切本鮪中拖羅",
+    "imgUrl": "https://order.genkisushi.com.hk/media/catalog/product/b/r/brand_site_400x290px_png__new_online_ordering_09.png?width=451&height=327&store=tc&image-type=small_image"
+  },
+  {
+    "name": "鹽烤牛舌",
+    "imgUrl": "https://order.genkisushi.com.hk/media/catalog/product/b/r/brand_site_400x290px_png__new_online_ordering_11.png?width=451&height=327&store=tc&image-type=small_image"
+  },
+  {
     "name": "熟帶子壽司",
     "imgUrl": "https://order.genkisushi.com.hk/media/catalog/product/2/5/2509_sep_core_menu_update_online-ordering-site_plp_steamed_scallop.png?width=451&height=327&store=tc&image-type=small_image"
   },
   {
     "name": "他他醬吉列蝦壽司",
     "imgUrl": "https://order.genkisushi.com.hk/media/catalog/product/2/0/2026_core_menu_ordering_site_plp_deep-fried_shrimp_with_tartar_sauce.png?width=451&height=327&store=tc&image-type=small_image"
+  },
+  {
+    "name": "海膽紅蝦脆海苔",
+    "imgUrl": "https://order.genkisushi.com.hk/media/catalog/product/b/r/brand_site_400x290px_png__new_online_ordering_10.png?width=451&height=327&store=tc&image-type=small_image"
   },
   {
     "name": "海鮮三貫",
@@ -450,14 +462,6 @@
   {
     "name": "炙燒白蝦壽司",
     "imgUrl": "https://order.genkisushi.com.hk/media/catalog/product/2/5/2509_sep_core_menu_update_online-ordering-site_plp_seared_white_shrimp.png?width=451&height=327&store=tc&image-type=small_image"
-  },
-  {
-    "name": "自選壽司盛(12件)",
-    "imgUrl": "https://order.genkisushi.com.hk/media/catalog/product/2/6/2601_7085_genki_pick_mix_sushi_platter_product_shot_v03_12set.png?width=451&height=327&store=tc&image-type=small_image"
-  },
-  {
-    "name": "自選壽司盛(24件)",
-    "imgUrl": "https://order.genkisushi.com.hk/media/catalog/product/2/6/2601_7085_genki_pick_mix_sushi_platter_product_shot_v03_24set.png?width=451&height=327&store=tc&image-type=small_image"
   },
   {
     "name": "日本芝士蛋糕",
