@@ -108,10 +108,6 @@
     "imgUrl": "https://order.genkisushi.com.hk/media/catalog/product/2/3/2307_5166_genki_sep_core_menu_revamp_otoro_product_shot.png?width=451&height=327&store=tc&image-type=small_image"
   },
   {
-    "name": "極上吞拿魚三貫",
-    "imgUrl": "https://order.genkisushi.com.hk/media/catalog/product/2/1/2109_03833_jap_gekhd_genki_otoro_new_product_v4.png?width=451&height=327&store=tc&image-type=small_image"
-  },
-  {
     "name": "黑松露吉列蠔壽司",
     "imgUrl": "https://order.genkisushi.com.hk/media/catalog/product/d/e/deep-fried_oyster_with_truffle_sauce.png?width=451&height=327&store=tc&image-type=small_image"
   },
@@ -192,16 +188,8 @@
     "imgUrl": "https://order.genkisushi.com.hk/media/catalog/product/2/0/2026_core_menu_ordering_site_plp_r1_marinated_chuu_toro_with_yuzu_pepper.png?width=451&height=327&store=tc&image-type=small_image"
   },
   {
-    "name": "平貝壽司",
-    "imgUrl": "https://order.genkisushi.com.hk/media/catalog/product/2/0/2026_core_menu_ordering_site_plp_pen_shell.png?width=451&height=327&store=tc&image-type=small_image"
-  },
-  {
-    "name": "蒜香牛油燒魷魚壽司",
-    "imgUrl": "https://order.genkisushi.com.hk/media/catalog/product/2/0/2026_core_menu_ordering_site_plp_seared_squid_with_garlic_butter.png?width=451&height=327&store=tc&image-type=small_image"
-  },
-  {
-    "name": "炸軟殼蟹壽司",
-    "imgUrl": "https://order.genkisushi.com.hk/media/catalog/product/2/0/2025_core_menu_ordering_site_plp_deep-fried_soft_shell_crab_1.png?width=451&height=327&store=tc&image-type=small_image"
+    "name": "極上吞拿魚三貫壽司",
+    "imgUrl": "https://order.genkisushi.com.hk/media/catalog/product/f/i/file_110.png?width=451&height=327&store=tc&image-type=small_image"
   },
   {
     "name": "梳乎厘穴子魚壽司",
@@ -468,6 +456,14 @@
     "imgUrl": "https://order.genkisushi.com.hk/media/catalog/product/d/e/deep-fried_shrimp_roll.png?width=451&height=327&store=tc&image-type=small_image"
   },
   {
+    "name": "平貝壽司",
+    "imgUrl": "https://order.genkisushi.com.hk/media/catalog/product/2/0/2026_core_menu_ordering_site_plp_pen_shell.png?width=451&height=327&store=tc&image-type=small_image"
+  },
+  {
+    "name": "蒜香牛油燒魷魚壽司",
+    "imgUrl": "https://order.genkisushi.com.hk/media/catalog/product/2/0/2026_core_menu_ordering_site_plp_seared_squid_with_garlic_butter.png?width=451&height=327&store=tc&image-type=small_image"
+  },
+  {
     "name": "牛油果卷",
     "imgUrl": "https://order.genkisushi.com.hk/media/catalog/product/a/v/avocado_roll.png?width=451&height=327&store=tc&image-type=small_image"
   },
@@ -588,6 +584,10 @@
     "imgUrl": "https://order.genkisushi.com.hk/media/catalog/product/d/e/deep-fried_chicken_soft_bone.png?width=451&height=327&store=tc&image-type=small_image"
   },
   {
+    "name": "炸雞翼",
+    "imgUrl": "https://order.genkisushi.com.hk/media/catalog/product/d/e/deep-fried_chicken_wing.png?width=451&height=327&store=tc&image-type=small_image"
+  },
+  {
     "name": "大阪章魚燒",
     "imgUrl": "https://order.genkisushi.com.hk/media/catalog/product/t/a/takoyaki.png?width=451&height=327&store=tc&image-type=small_image"
   },
@@ -642,6 +642,10 @@
   {
     "name": "兒童壽司盛 A",
     "imgUrl": "https://order.genkisushi.com.hk/media/catalog/product/2/0/2026_core_menu_ordering_site_plp_kids_sushi_set_a_1.png?width=451&height=327&store=tc&image-type=small_image"
+  },
+  {
+    "name": "兒童壽司盛 B",
+    "imgUrl": "https://order.genkisushi.com.hk/media/catalog/product/2/0/2026_core_menu_ordering_site_plp_kids_sushi_set_b_1.png?width=451&height=327&store=tc&image-type=small_image"
   },
   {
     "name": "麻糬今川燒 (北海道牛乳味)",
