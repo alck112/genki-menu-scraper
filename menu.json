@@ -164,6 +164,10 @@
     "imgUrl": "https://order.genkisushi.com.hk/media/catalog/product/2/0/2025_core_menu_ordering_site_plp_kohada.png?width=451&height=327&store=tc&image-type=small_image"
   },
   {
+    "name": "魷魚壽司",
+    "imgUrl": "https://order.genkisushi.com.hk/media/catalog/product/2/0/2025_core_menu_ordering_site_plp_squid.png?width=451&height=327&store=tc&image-type=small_image"
+  },
+  {
     "name": "炭烤雞肉壽司",
     "imgUrl": "https://order.genkisushi.com.hk/media/catalog/product/2/0/2025_core_menu_ordering_site_plp_charcoal_grilled_chicken.png?width=451&height=327&store=tc&image-type=small_image"
   },
@@ -196,6 +200,10 @@
     "imgUrl": "https://order.genkisushi.com.hk/media/catalog/product/2/0/2026_core_menu_ordering_site_plp_pen_shell.png?width=451&height=327&store=tc&image-type=small_image"
   },
   {
+    "name": "螺片壽司",
+    "imgUrl": "https://order.genkisushi.com.hk/media/catalog/product/w/h/whelk_1.png?width=451&height=327&store=tc&image-type=small_image"
+  },
+  {
     "name": "蒜香牛油燒魷魚壽司",
     "imgUrl": "https://order.genkisushi.com.hk/media/catalog/product/2/0/2026_core_menu_ordering_site_plp_seared_squid_with_garlic_butter.png?width=451&height=327&store=tc&image-type=small_image"
   },
@@ -206,10 +214,6 @@
   {
     "name": "梳乎厘穴子魚壽司",
     "imgUrl": "https://order.genkisushi.com.hk/media/catalog/product/2/6/2609_7527_genki_digital_materials_-_prime_anago_ordering_site_tc.png?width=451&height=327&store=tc&image-type=small_image"
-  },
-  {
-    "name": "螺片壽司",
-    "imgUrl": "https://order.genkisushi.com.hk/media/catalog/product/w/h/whelk.png?width=451&height=327&store=tc&image-type=small_image"
   },
   {
     "name": "赤海蝦壽司",
@@ -560,70 +564,6 @@
     "imgUrl": "https://order.genkisushi.com.hk/media/catalog/product/2/0/2023_core_menu_ordering_site_plp_r2_soft_shell_crab_salad_caesar_dressing__1.png?width=451&height=327&store=tc&image-type=small_image"
   },
   {
-    "name": "野菜味噌湯",
-    "imgUrl": "https://order.genkisushi.com.hk/media/catalog/product/2/0/2026_core_menu_ordering_site_plp_veggie_miso_soup.png?width=451&height=327&store=tc&image-type=small_image"
-  },
-  {
-    "name": "大阪風炸餃子",
-    "imgUrl": "https://order.genkisushi.com.hk/media/catalog/product/2/0/2026_core_menu_ordering_site_plp_deep-fried_dumpling_in_takoyaki_style.png?width=451&height=327&store=tc&image-type=small_image"
-  },
-  {
-    "name": "炸三文魚皮",
-    "imgUrl": "https://order.genkisushi.com.hk/media/catalog/product/2/0/2026_core_menu_ordering_site_plp_deep-fried_salmon_skin.png?width=451&height=327&store=tc&image-type=small_image"
-  },
-  {
-    "name": "野菜天婦羅",
-    "imgUrl": "https://order.genkisushi.com.hk/media/catalog/product/2/0/2023_core_menu_ordering_site_plp_assorted_veggie_tempura_v2.png?width=451&height=327&store=tc&image-type=small_image"
-  },
-  {
-    "name": "原味薯條",
-    "imgUrl": "https://order.genkisushi.com.hk/media/catalog/product/2/0/2026_core_menu_ordering_site_plp_original_fries.png?width=451&height=327&store=tc&image-type=small_image"
-  },
-  {
-    "name": "芝士薯條",
-    "imgUrl": "https://order.genkisushi.com.hk/media/catalog/product/2/0/2026_core_menu_ordering_site_plp_fries_with_cheese.png?width=451&height=327&store=tc&image-type=small_image"
-  },
-  {
-    "name": "炸雞軟骨",
-    "imgUrl": "https://order.genkisushi.com.hk/media/catalog/product/d/e/deep-fried_chicken_soft_bone.png?width=451&height=327&store=tc&image-type=small_image"
-  },
-  {
-    "name": "炸雞翼",
-    "imgUrl": "https://order.genkisushi.com.hk/media/catalog/product/d/e/deep-fried_chicken_wing.png?width=451&height=327&store=tc&image-type=small_image"
-  },
-  {
-    "name": "大阪章魚燒",
-    "imgUrl": "https://order.genkisushi.com.hk/media/catalog/product/t/a/takoyaki.png?width=451&height=327&store=tc&image-type=small_image"
-  },
-  {
-    "name": "章魚唐揚",
-    "imgUrl": "https://order.genkisushi.com.hk/media/catalog/product/2/0/2026_core_menu_ordering_site_plp_deep-fried_octopus.png?width=451&height=327&store=tc&image-type=small_image"
-  },
-  {
-    "name": "炸軟殼蟹",
-    "imgUrl": "https://order.genkisushi.com.hk/media/catalog/product/d/e/deep-fried_soft_shell_crab_1.png?width=451&height=327&store=tc&image-type=small_image"
-  },
-  {
-    "name": "香脆雞扒",
-    "imgUrl": "https://order.genkisushi.com.hk/media/catalog/product/2/0/2026_core_menu_ordering_site_plp_deep-fried_chicken_fillet.png?width=451&height=327&store=tc&image-type=small_image"
-  },
-  {
-    "name": "香甜粟米杯 (含牛油)",
-    "imgUrl": "https://order.genkisushi.com.hk/media/catalog/product/2/0/2023_core_menu_ordering_site_plp_sweet_corn_w_butter_v2.png?width=451&height=327&store=tc&image-type=small_image"
-  },
-  {
-    "name": "蟹肉蟹膏茶碗蒸",
-    "imgUrl": "https://order.genkisushi.com.hk/media/catalog/product/2/0/2023_core_menu_ordering_site_plp_r2_steamed_egg_custard_with_crab_meat_with_crab_paste.png?width=451&height=327&store=tc&image-type=small_image"
-  },
-  {
-    "name": "麵豉湯",
-    "imgUrl": "https://order.genkisushi.com.hk/media/catalog/product/2/0/2025_core_menu_ordering_site_plp_hit_sushi_set_for_one-02_1.png?width=451&height=327&store=tc&image-type=small_image"
-  },
-  {
-    "name": "三文魚湯",
-    "imgUrl": "https://order.genkisushi.com.hk/media/catalog/product/2/0/2025_core_menu_ordering_site_plp_salmon_miso_soup.png?width=451&height=327&store=tc&image-type=small_image"
-  },
-  {
     "name": "湯烏冬",
     "imgUrl": "https://order.genkisushi.com.hk/media/catalog/product/u/d/udon_1.png?width=451&height=327&store=tc&image-type=small_image"
   },
@@ -658,6 +598,14 @@
   {
     "name": "迷你泡芙(4件)",
     "imgUrl": "https://order.genkisushi.com.hk/media/catalog/product/m/i/mini_puff.png?width=451&height=327&store=tc&image-type=small_image"
+  },
+  {
+    "name": "野菜味噌湯",
+    "imgUrl": "https://order.genkisushi.com.hk/media/catalog/product/2/0/2026_core_menu_ordering_site_plp_veggie_miso_soup.png?width=451&height=327&store=tc&image-type=small_image"
+  },
+  {
+    "name": "野菜天婦羅",
+    "imgUrl": "https://order.genkisushi.com.hk/media/catalog/product/2/0/2023_core_menu_ordering_site_plp_assorted_veggie_tempura_v2.png?width=451&height=327&store=tc&image-type=small_image"
   },
   {
     "name": "紅豆忌廉大福",
